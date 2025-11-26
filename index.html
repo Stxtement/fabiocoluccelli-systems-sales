@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>fabiocoluccelli.de</title>
+<link rel="stylesheet" href="style.css">
+<link rel="icon" href="favicon.ico">
+<link rel="apple-touch-icon" href="icon-192.png">
+<meta name="theme-color" content="#0c0e13">
+</head>
+
+<body>
+
+<div class="gradient-ball ball1"></div>
+<div class="gradient-ball ball2"></div>
+
+<header>
+    <div class="logo">IT<span>Services</span> 2025</div>
+
+    <nav class="nav-desktop">
+        <a href="#leistungen">Leistungen</a>
+        <a href="#ueber-mich">Über mich</a>
+        <a href="impressum.html">Impressum</a>
+        <a href="datenschutz.html">Datenschutz</a>
+    </nav>
+
+    <div class="hamburger" onclick="toggleMenu()">
+        <span></span>
+        <span></span>
+        <span></span>
+    </div>
+
+    <nav class="nav-mobile" id="mobileMenu">
+        <a href="#leistungen" onclick="toggleMenu()">Leistungen</a>
+        <a href="#ueber-mich" onclick="toggleMenu()">Über mich</a>
+        <a href="impressum.html" onclick="toggleMenu()">Impressum</a>
+        <a href="datenschutz.html" onclick="toggleMenu()">Datenschutz</a>
+    </nav>
+</header>
+
+
+<section class="hero">
+    <h1>IT, die wie Zukunft wirkt.</h1>
+    <p>Moderne, sichere und effiziente IT-Lösungen für moderne Unternehmen – schnell, flexibel und professionell.</p>
+</section>
+
+<section id="leistungen" class="section">
+    <h2>Leistungen</h2>
+
+    <div class="cards">
+
+        <div class="card">
+            <h3>IT-Support & schnelle Hilfe</h3>
+            <p>Ich löse technische Probleme zuverlässig und unkompliziert: Computer, Programme, Drucker oder E-Mail. 
+               Schnelle Unterstützung – auch per Fernzugriff.</p>
+        </div>
+
+        <div class="card">
+            <h3>Microsoft 365 Betreuung</h3>
+            <p>Einrichtung, Verwaltung und Optimierung Ihres Microsoft 365 Systems. 
+               Sichere E-Mail, Teams, OneDrive & moderne Zusammenarbeit für Ihr Unternehmen.</p>
+        </div>
+
+        <div class="card">
+            <h3>Mobile Geräte & Apple Betreuung</h3>
+            <p>iPhones, iPads und MacBooks professionell verwalten, absichern und einrichten – ideal für kleine Teams und mobiles Arbeiten.</p>
+        </div>
+
+        <div class="card">
+            <h3>IT-Sicherheit für Unternehmen</h3>
+            <p>Schutz vor Cyberangriffen, Spam-Filtern, unsicheren Passwörtern und Datenverlust. 
+               Moderne Sicherheitsrichtlinien für einen sorgenfreien Arbeitsalltag.</p>
+        </div>
+
+        <div class="card">
+            <h3>Netzwerk & WLAN</h3>
+            <p>Stabiles und schnelles WLAN, korrekt eingerichtete Router und ein verlässliches Büro-Netzwerk – ohne Ausfälle oder Funklöcher.</p>
+        </div>
+
+        <div class="card">
+            <h3>Backup & Datensicherung</h3>
+            <p>Automatische Sicherungen Ihrer Daten – lokal oder in der Cloud. 
+               Damit wichtige Dokumente niemals verloren gehen.</p>
+        </div>
+
+        <div class="card">
+            <h3>Server & Linux-Systeme</h3>
+            <p>Einrichtung und Betreuung von Servern, Speicherlösungen und speziellen Anwendungen. 
+               Stabil, sicher und auf Ihr Unternehmen abgestimmt.</p>
+        </div>
+
+        <div class="card">
+            <h3>Rundum-Betreuung & Servicepakete</h3>
+            <p>Monatliche Pakete für Unternehmen, die eine feste Ansprechperson möchten: Updates, Wartung, Monitoring und bequemer Komplettservice.</p>
+        </div>
+		
+		<div class="card">
+    <h3>Individuelle IT-Lösungen für Ihr Unternehmen</h3>
+    <p>Jedes Unternehmen arbeitet anders – deshalb biete ich keine Standardlösungen. 
+       Ich analysiere Ihre aktuelle IT, verstehe Ihre Abläufe und entwickle darauf abgestimmte Systeme: 
+       von sicheren Arbeitsplätzen über klare Datenstrukturen bis hin zu modernen, effizienten Arbeitsprozessen. 
+       So entsteht eine IT, die genau zu Ihnen passt und den Alltag spürbar erleichtert.</p>
+</div>
+
+<div class="card">
+    <h3>Rent Your IT Support</h3>
+    <p>Ihr persönlicher IT-Support zum monatlichen Festpreis. 
+       Regelmäßige Wartung, schnelle Hilfe, feste Ansprechpartner und sichere Systeme – 
+       ohne Überraschungskosten. Ideal für Unternehmen, die eine verlässliche und moderne IT-Betreuung möchten.
+    </p>
+</div>
+
+
+
+    </div>
+</section>
+
+
+<section id="ueber-mich" class="section">
+    <h2>Über mich</h2>
+    <div class="profile-card">
+        <img src="profilbild.jpg" class="profile-img" alt="Profilbild">
+        <div class="profile-text">
+            <h3>[Dein Name]</h3>
+            <p>IT-Administrator mit Erfahrung in Support, Microsoft 365, Linux, Intune, Netzwerken und moderner Infrastruktur.</p>
+            <p>Mein Ziel ist es, kleinen Unternehmen eine stabile, sichere und professionell betreute IT-Landschaft zu ermöglichen.</p>
+        </div>
+    </div>
+</section>
+
+
+<section id="warum-individuelle-it" class="section">
+    <h2>Warum individuelle IT wichtig ist</h2>
+
+    <div class="compare-grid">
+
+        <!-- NEGATIVER TEIL -->
+        <div class="compare-card bad">
+            <div class="compare-icon">
+                <!-- Fehlersymbol -->
+                <svg width="40" height="40" fill="none" stroke="currentColor" stroke-width="2">
+                    <circle cx="20" cy="20" r="12"/>
+                    <line x1="14" y1="14" x2="26" y2="26"/>
+                    <line x1="26" y1="14" x2="14" y2="26"/>
+                </svg>
+            </div>
+
+            <h3>Ohne individuelle IT</h3>
+            <p>Unpassende Technik, komplizierte Abläufe und Systeme, die mehr blockieren als helfen. 
+               Nichts ist auf Ihr Unternehmen abgestimmt – jeder arbeitet irgendwie anders, nichts greift ineinander.</p>
+
+            <ul class="bad-list">
+                <li>häufige Ausfälle & Störungen</li>
+                <li>Programme, die niemand nutzt</li>
+                <li>fehlende Sicherheit an den falschen Stellen</li>
+                <li>mehr Zeitverlust als Produktivität</li>
+                <li>ständiger Supportbedarf</li>
+            </ul>
+
+            <p class="bad-bottom">Kurz gesagt: <strong>Ihre IT bremst Sie aus statt zu helfen.</strong></p>
+        </div>
+
+        <!-- POSITIVER TEIL -->
+        <div class="compare-card good">
+            <div class="compare-icon">
+                <!-- Erfolgssymbol -->
+                <svg width="40" height="40" fill="none" stroke="currentColor" stroke-width="2">
+                    <circle cx="20" cy="20" r="12"/>
+                    <path d="M14 20l4 4 8-8"/>
+                </svg>
+            </div>
+
+            <h3>Mit individueller IT</h3>
+            <p>Ihre Systeme sind so aufgebaut, dass sie Ihre Abläufe unterstützen – nicht behindern. 
+               Alles arbeitet zusammen, ist sicher, stabil und wächst mit Ihrem Unternehmen.</p>
+
+            <ul class="good-list">
+                <li>stabile & zuverlässige Technik</li>
+                <li>Abläufe, die schneller funktionieren</li>
+                <li>passgenaue Sicherheitskonzepte</li>
+                <li>wirtschaftlicher & effizienter arbeiten</li>
+                <li>geringer Supportaufwand</li>
+            </ul>
+
+            <p class="good-bottom">Kurz gesagt: <strong>Ihre IT arbeitet endlich für Sie – nicht gegen Sie.</strong></p>
+        </div>
+
+    </div>
+</section>
+
+<section id="arbeitsweise" class="section">
+    <h2>So arbeite ich</h2>
+
+    <div class="timeline">
+
+        <div class="timeline-item">
+            <div class="timeline-icon">
+                <!-- Kontakt Icon -->
+                <svg width="30" height="30" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M4 4h24v18H4z"/>
+                    <path d="M4 4l12 10L28 4"/>
+                </svg>
+            </div>
+            <div class="timeline-content">
+                <h3>1. Kontaktaufnahme</h3>
+                <p>Sie melden sich – per E-Mail, Telefon oder Formular. Schnell, unkompliziert, ohne Wartezeiten.</p>
+            </div>
+        </div>
+
+        <div class="timeline-item">
+            <div class="timeline-icon">
+                <!-- Gespräch Icon -->
+                <svg width="30" height="30" fill="none" stroke="currentColor" stroke-width="2">
+                    <circle cx="12" cy="12" r="5"/>
+                    <circle cx="24" cy="18" r="5"/>
+                    <path d="M14 14l6 4"/>
+                </svg>
+            </div>
+            <div class="timeline-content">
+                <h3>2. Erstes Kennenlerngespräch</h3>
+                <p>Wir sprechen über Ihre Ziele, Wünsche und Herausforderungen – verständlich und ohne Fachchinesisch.</p>
+            </div>
+        </div>
+
+        <div class="timeline-item">
+            <div class="timeline-icon">
+                <!-- Analyse Icon -->
+                <svg width="30" height="30" fill="none" stroke="currentColor" stroke-width="2">
+                    <circle cx="14" cy="14" r="8"/>
+                    <path d="M20 20l6 6"/>
+                </svg>
+            </div>
+            <div class="timeline-content">
+                <h3>3. Übersicht & Analyse</h3>
+                <p>Ich verschaffe mir einen klaren Überblick über Ihre aktuelle IT-Struktur – was läuft gut, was muss besser werden?</p>
+            </div>
+        </div>
+
+        <div class="timeline-item">
+            <div class="timeline-icon">
+                <!-- Planung Icon -->
+                <svg width="30" height="30" fill="none" stroke="currentColor" stroke-width="2">
+                    <rect x="4" y="6" width="24" height="18" rx="2"/>
+                    <path d="M8 10h16M8 14h10M8 18h14"/>
+                </svg>
+            </div>
+            <div class="timeline-content">
+                <h3>4. Individuelle Lösungsplanung</h3>
+                <p>Ich entwickle eine maßgeschneiderte IT-Lösung, die genau zu Ihrem Unternehmen und Ihren Abläufen passt.</p>
+            </div>
+        </div>
+
+        <div class="timeline-item">
+            <div class="timeline-icon">
+                <!-- Kosten Icon -->
+                <svg width="30" height="30" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M12 10h10M12 14h6M12 18h10"/>
+                    <circle cx="8" cy="14" r="3"/>
+                </svg>
+            </div>
+            <div class="timeline-content">
+                <h3>5. Klare Kostenübersicht</h3>
+                <p>Transparente Preise, keine versteckten Gebühren, klare Planung. Sie wissen vorher genau, was Sie bekommen.</p>
+            </div>
+        </div>
+
+        <div class="timeline-item">
+            <div class="timeline-icon">
+                <!-- Umsetzung Icon -->
+                <svg width="30" height="30" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M6 22l4-10h10l4 10H6z"/>
+                    <circle cx="15" cy="8" r="2"/>
+                </svg>
+            </div>
+            <div class="timeline-content">
+                <h3>6. Umsetzung & Testphase</h3>
+                <p>Ich setze die Lösung um, richte alles ein und teste gemeinsam mit Ihrem Team, bis alles perfekt läuft.</p>
+            </div>
+        </div>
+
+        <div class="timeline-item">
+            <div class="timeline-icon">
+                <!-- Abschluss Icon -->
+                <svg width="30" height="30" fill="none" stroke="currentColor" stroke-width="2">
+                    <circle cx="15" cy="15" r="10"/>
+                    <path d="M10 15l4 4 7-7"/>
+                </svg>
+            </div>
+            <div class="timeline-content">
+                <h3>7. Abschluss & Übergabe</h3>
+                <p>Zum Schluss erhalten Sie eine klare Übersicht über alles, was umgesetzt wurde – inklusive Empfehlungen für die Zukunft.</p>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+
+<footer class="footer">
+    <div class="footer-content">
+        <div class="footer-col">
+            <h4>IT Services 2025</h4>
+            <p>Moderne IT-Lösungen für Unternehmen.</p>
+        </div>
+        <div class="footer-col">
+            <h4>Navigation</h4>
+            <a href="index.html">Startseite</a>
+            <a href="#leistungen">Leistungen</a>
+            <a href="#ueber-mich">Über mich</a>
+        </div>
+        <div class="footer-col">
+            <h4>Rechtliches</h4>
+            <a href="impressum.html">Impressum</a>
+            <a href="datenschutz.html">Datenschutz</a>
+        </div>
+    </div>
+
+    <div class="footer-bottom">
+        © 2025 IT Services – Alle Rechte vorbehalten
+    </div>
+</footer>
+
+<script>
+function toggleMenu() {
+    document.body.classList.toggle('menu-open');
+}
+</script>
+
+
+</body>
+
+<noscript>
+    <div class="no-js-warning">
+        JavaScript ist für die Nutzung dieser Website erforderlich. 
+        Bitte aktivieren Sie JavaScript in Ihrem Browser.
+    </div>
+</noscript>
+
+
+
+
+</html>
